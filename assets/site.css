@@ -1336,3 +1336,20 @@ a:hover{color:#174f50}
 @media(max-width:780px){.earth-system-visual{grid-template-columns:1fr;gap:14px}.earth-visual-copy{max-width:620px}.earth-visual-art{max-width:520px;width:100%;margin:0 auto}.earth-system-svg{max-height:330px}}
 @media(max-width:480px){.earth-system-visual{padding:21px 17px}.earth-system-svg{max-height:275px}.earth-visual-caption{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.earth-system-svg .orbit{animation:none!important}}
+
+/* Dark treatment for the connected climate-system feature only */
+.earth-system-visual{background:radial-gradient(ellipse at 78% 48%,rgba(48,104,111,.28),transparent 43%),linear-gradient(125deg,#10242d 0%,#142f38 56%,#193943 100%);border:1px solid #31545b;box-shadow:0 18px 48px rgba(8,24,30,.12);color:#e5efeb}
+.earth-visual-copy .eyebrow{color:#8fc5b6}
+.earth-visual-copy h3{color:#f0f5f2}
+.earth-visual-copy>p{color:#b8cbc7}
+.earth-visual-current{border-top-color:rgba(169,205,194,.2)}
+.earth-visual-dot{background:#8fc5b6;box-shadow:0 0 0 5px rgba(143,197,182,.13)}
+.earth-visual-label{color:#a8d9c9}
+.earth-visual-current p{color:#d0ded9}
+.earth-visual-controls button{background:#1c3b44;border-color:#42666c;color:#e1eeea}
+.earth-visual-controls button:hover{background:#28515a}
+.earth-visual-controls span{color:#9eb8b3}
+.earth-visual-caption{color:#9ebbb5}
+.earth-system-svg{max-height:410px}
+@media(max-width:780px){.earth-system-svg{max-height:340px}}
+@media(max-width:480px){.earth-system-svg{max-height:290px}}
